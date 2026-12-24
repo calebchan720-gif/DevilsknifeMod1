@@ -1,0 +1,2 @@
+{ "required": true, "package": "devilsknife.mixin", "compatibilityLevel": "JAVA_21",
+  "mixins": ["SwapHandsMixin"], "injectors": { "defaultRequire": 1 } }

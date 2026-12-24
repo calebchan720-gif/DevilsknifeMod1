@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "devilsknife",
+  "version": "1.1.0",
+  "name": "DevilsKnife",
+  "environment": "*",
+  "entrypoints": { "main": ["devilsknife.DevilsKnifeMod"] },
+  "mixins": ["devilsknife.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
